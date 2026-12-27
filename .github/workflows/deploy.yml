@@ -65,10 +65,19 @@ jobs:
           rm -f assets/rendercv/rendercv_output/*.typ
 
       - name: Build Jekyll site
+        shell: bash
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          OWNER_SITE="${GITHUB_REPOSITORY_OWNER}.github.io"
+          if [ "${REPO_NAME,,}" = "${OWNER_SITE,,}" ]; then
+            BASEURL=""
+          else
+            BASEURL="/${REPO_NAME}"
+          fi
+          echo "Building Jekyll site with baseurl='${BASEURL}'"
           export JEKYLL_ENV=production
-          bundle exec jekyll build
+          bundle exec jekyll build --baseurl "${BASEURL}"
 
       - name: Purge unused CSS
         run: |

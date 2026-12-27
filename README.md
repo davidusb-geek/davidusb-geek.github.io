@@ -2,7 +2,7 @@
 
 Personal academic and engineering website built with [Jekyll](https://jekyllrb.com/) using the [al-folio](https://github.com/alshedivat/al-folio) theme and automatically deployed via GitHub Actions to GitHub Pages:
 
-**Live site:** <https://davidusb-geek.github.io/davidusb/>
+**Live site:** <https://davidusb-geek.github.io/>
 
 ## Structure
 

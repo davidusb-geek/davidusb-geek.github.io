@@ -3,7 +3,7 @@ cv:
   headline: Electrical Engineer — Control Systems, Energy Management & Data Science
   location: Grenoble, France
   email: davidusb@gmail.com
-  website: https://davidusb-geek.github.io/davidusb/
+  website: https://davidusb-geek.github.io/
 
   social_networks:
     - network: GitHub
@@ -17,8 +17,8 @@ cv:
         area: Electrical Engineering
         degree: PhD
         studyType: Doctor in Electrical Engineering (PhD)
-        start_date: 2008
-        end_date: 2011
+        start_date: "2008"
+        end_date: "2011"
         location: Grenoble, France
         highlights:
           - "Dissertation: [Optimal Control of Fuel Cell Power Systems](https://docs.google.com/open?id=0B8l_bRKNMs4IYWJhODdlNGQtYzEzMC00M2Y4LWJjZWMtMWQzYzA1MDE4ZmE2) (G2ELab & GIPSA-lab, defended October 25, 2011)."
@@ -28,8 +28,8 @@ cv:
         area: Electrical Engineering
         degree: MSc
         studyType: Master in Electrical Engineering (MSc)
-        start_date: 2007
-        end_date: 2008
+        start_date: "2007"
+        end_date: "2008"
         location: Grenoble, France
         highlights:
           - "Master's thesis: [Commande Robuste d'un Système Aéronautique Embarqué](http://docs.google.com/fileview?id=0B8l_bRKNMs4IYTliYThiODYtOTZiZi00M2Y2LTk1N2ItY2JhNWFkMjZjM2Nk&hl=en) (in French)."
@@ -38,30 +38,21 @@ cv:
         area: Electrical Engineering
         degree: BS
         studyType: Electrical Engineer (B.S.)
-        start_date: 2000
-        end_date: 2006
+        start_date: "2000"
+        end_date: "2006"
         location: Caracas, Venezuela
         highlights:
           - "Thesis: [Control Discontinuo de Máquinas Sincrónicas Mediante Modos Deslizantes](http://docs.google.com/fileview?id=0B8l_bRKNMs4INTQ2NTMxY2ItYzg3Yi00N2Q3LTk2YTQtYzg3ZWRjNDNhODRi&hl=en) (in Spanish)."
 
     Projects:
       - name: "EMHASS — Energy Management for Home Assistant"
-        start_date: 2021
+        start_date: "2021"
         end_date: present
         url: https://github.com/davidusb-geek/emhass
         summary: Open-source Python framework implementing Linear Programming optimization for household energy management, solar PV self-consumption, deferrable loads, and battery storage in Home Assistant.
         highlights:
           - Integrates PV generation and load forecasting with day-ahead tariff and battery scheduling.
           - Published documentation at [emhass.readthedocs.io](https://emhass.readthedocs.io/) and companion Home Assistant add-on.
-
-      - name: "Residential Solar PV Self-Consumption Installation (PV à la maison)"
-        date: 2020
-        summary: Design, administrative permitting (Consuel/Enedis), installation, and techno-economic evaluation of a 5 kWp residential PV plant achieving a 41.3% annual electricity bill reduction.
-
-      - name: "Modelo del Sistema Eléctrico Nacional (SEN Venezuela)"
-        date: 2012
-        url: https://github.com/davidusb-geek/Modelo_SEN_PSAT
-        summary: Open-source load-flow and dynamic stability simulation model of the Venezuelan National Interconnected Power System (765 kV to 115 kV) built for MATLAB/Octave and PSAT.
 
     Publications:
       - title: "X-in-the-Loop Methodology for Proton Exchange Membrane Fuel Cell Systems Design: Review of Advances and Challenges"
@@ -71,7 +62,7 @@ cv:
           - C. Retière
           - L. Garnier
           - J.-P. Poirot-Crouvezier
-        date: 2025
+        date: "2025"
         journal: "Energies, Vol. 18, No. 14, 3774"
         publisher: "Energies (MDPI), Vol. 18, No. 14"
         doi: 10.3390/en18143774
@@ -82,10 +73,10 @@ cv:
           - P. M. De Oliveira-De Jesus
           - J. C. Castro-Galeano
           - "**D. Hernández-Torres**"
-        date: 2020
+        date: "2020"
         journal: "Heliyon, Vol. 6, No. 3"
         publisher: "Heliyon (Elsevier), Vol. 6, No. 3"
-        url: https://www.sciencedirect.com/science/article/pii/S2405844020303790
+        doi: 10.1016/j.heliyon.2020.e03534
 
       - title: "Techno-economical optimization of wind power production including Lithium and/or Hydrogen sizing in the context of the day ahead market in island grids"
         authors:
@@ -93,20 +84,20 @@ cv:
           - C. Turpin
           - X. Roboam
           - B. Sareni
-        date: 2019
+        date: "2019"
         journal: "Mathematics and Computers in Simulation, Vol. 158, pp. 162–178"
         publisher: "Mathematics and Computers in Simulation, Vol. 158, pp. 162–178"
-        url: https://www.sciencedirect.com/science/article/abs/pii/S0378475418301940
+        doi: 10.1016/j.matcom.2018.07.010
 
       - title: "A hierarchical methodology for the integral net energy design of small-scale hybrid renewable energy systems"
         authors:
           - "**D. Hernández-Torres**"
           - A. J. Urdaneta Urdaneta
           - P. De Oliveira-De Jesus
-        date: 2015
+        date: "2015"
         journal: "Renewable & Sustainable Energy Reviews, Vol. 52"
         publisher: "Renewable & Sustainable Energy Reviews, Vol. 52"
-        url: https://www.sciencedirect.com/science/article/pii/S1364032115006553
+        doi: 10.1016/j.rser.2015.07.008
 
       - title: "A robust multivariable approach for hybrid fuel cell supercapacitor power generation system"
         authors:
@@ -114,27 +105,18 @@ cv:
           - D. Riu
           - O. Sename
           - F. Druart
-        date: 2011
+        date: "2011"
         journal: "The European Physical Journal Applied Physics, Vol. 54, Issue 2"
         publisher: "The European Physical Journal Applied Physics, Vol. 54, Issue 2"
-        url: https://www.epjap.org/
+        doi: 10.1051/epjap/2011100252
 
     Skills:
       - name: Control & Power Systems
         summary: "Robust & Optimal Control (LPV, Sliding Mode, H-infinity), Fuel Cell & Hybrid Energy Storage Systems, Power System Load Flow & Dynamic Stability (PSAT, MATLAB/Simulink), Smart-Grid Techno-Economic Optimization (LP / MILP)"
-        keywords:
-          - Robust & Optimal Control (LPV, Sliding Mode, H-infinity)
-          - Fuel Cell & Hybrid Energy Storage Systems
-          - Power System Load Flow & Dynamic Stability (PSAT, MATLAB/Simulink)
-          - Smart-Grid Techno-Economic Optimization (LP / MILP)
+        keywords: "Robust & Optimal Control (LPV, Sliding Mode, H-infinity), Fuel Cell & Hybrid Energy Storage Systems, Power System Load Flow & Dynamic Stability (PSAT, MATLAB/Simulink), Smart-Grid Techno-Economic Optimization (LP / MILP)"
       - name: Software & Data Science
         summary: "Python, Time-Series Forecasting, Mathematical Optimization, Home Assistant / ESPHome / PlatformIO, Linux & Git"
-        keywords:
-          - Python
-          - Time-Series Forecasting
-          - Mathematical Optimization
-          - Home Assistant / ESPHome / PlatformIO
-          - Linux & Git
+        keywords: "Python, Time-Series Forecasting, Mathematical Optimization, Home Assistant / ESPHome / PlatformIO, Linux & Git"
 
     Languages:
       - name: Spanish
